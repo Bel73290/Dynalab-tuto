@@ -6,11 +6,7 @@ Temps D'usinage d'un dessin
 Installation
 ------------
 
-To use Lumache, first install it using pip:
-
-.. code-block:: console
-
-   (.venv) $ pip install lumache
+Ceci est un test de l'intsallation
 
 Creating recipes
 ----------------
